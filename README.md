@@ -79,7 +79,7 @@ Il campo `access` della risposta va usato come `<TOKEN>` nei comandi successivi.
 ```
 http POST http://127.0.0.1:8000/api/polls/ title="Sondaggio di prova" "Authorization: Bearer <TOKEN>"
 ```
-Nel db demo ci sono già 4 sondaggi, quindi il nuovo esce con `id=5` (l'ho verificato io stesso lanciando il comando). Uso quell'id nei comandi successivi.
+Nel db demo ci sono già 4 sondaggi, quindi il nuovo esce con `id=5`. Uso quell'id nei comandi successivi.
 
 ```
 http PUT http://127.0.0.1:8000/api/polls/5/ title="Sondaggio aggiornato" "Authorization: Bearer <TOKEN>"
@@ -91,19 +91,19 @@ Stesso discorso per la choice: nel db ce n'erano già 13, quindi la nuova ha `id
 ```
 http POST http://127.0.0.1:8000/api/polls/5/choices/14/vote/ "Authorization: Bearer <TOKEN>"
 ```
-Rilanciando lo stesso comando una seconda volta ottengo un `403 Forbidden` con `"Hai già votato in questo sondaggio."` — provato di persona.
+Rilanciando lo stesso comando una seconda volta ottengo un `403 Forbidden` con `"Hai già votato in questo sondaggio."`.
 
 **4. Cancellazione dei propri dati**
 ```
 http DELETE http://127.0.0.1:8000/api/polls/5/ "Authorization: Bearer <TOKEN>"
 ```
-`user_demo` cancella il sondaggio che ha creato lui stesso al passo 3: `204 No Content`, tutto ok.
+`user_demo` cancella il sondaggio che ha creato lui stesso al passo 3: `204 No Content`.
 
 **5. Azione vietata (permessi a livello di oggetto)**
 ```
 http DELETE http://127.0.0.1:8000/api/polls/1/ "Authorization: Bearer <TOKEN>"
 ```
-Il sondaggio con `id=1` appartiene all'admin, quindi `user_demo` prende un `403 Forbidden` — provato dal vivo, i permessi funzionano davvero e non solo nella documentazione.
+Il sondaggio con `id=1` appartiene all'admin, quindi `user_demo` prende un `403 Forbidden` 
 
 ## Struttura del progetto
 Il progetto è diviso in due app Django separate:
