@@ -57,7 +57,7 @@ L'endpoint di voto è avvolto in una transazione atomica (`transaction.atomic`):
 
 ## Test Workflow (HTTPie)
 
-Per i test uso [HTTPie](https://httpie.io/), accettato dal prof come client minimale per testare la REST API.
+Per i test uso [HTTPie](https://httpie.io/), come client minimale per testare la REST API.
 
 **Base URL locale:** `http://127.0.0.1:8000`
 **Base URL di produzione:** `https://scarpinomirko.pythonanywhere.com`
