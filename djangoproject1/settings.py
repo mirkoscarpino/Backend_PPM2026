@@ -2,10 +2,8 @@ import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-x%fxt+*6e&k$42x4(_tm%h8!n$kayc9tt5&jlh7_if0y3w@yco')
-
-DEBUG = os.environ.get('DJANGO_DEBUG', 'True') == 'True'
+DEBUG = os.environ.get('DJANGO_DEBUG', 'False') == 'True'
 
 ALLOWED_HOSTS = ['scarpmirko.pythonanywhere.com', '127.0.0.1']
 

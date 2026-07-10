@@ -3,7 +3,7 @@
 **Studente:** Scarpino Mirko
 
 ## URL di Deploy
-Il progetto è online e testabile a questo indirizzo: [INSERISCI LINK PYTHONANYWHERE]
+Il progetto è online e testabile a questo indirizzo: https://scarpinomirko.pythonanywhere.com/
 
 ## Descrizione
 Progetto per l'esame di Back-end PPM (scelta: REST API). L'applicazione permette di gestire dei sondaggi. Gli utenti non autenticati possono leggere la lista dei sondaggi e i risultati. Gli utenti registrati possono creare nuovi sondaggi, modificarli o eliminarli (solo se ne sono gli autori) e votare le varie opzioni.
@@ -41,7 +41,7 @@ Per testare l'API da terminale è necessario installare **HTTPie**.
 **Link di installazione:** [https://httpie.io/](https://httpie.io/)
 
 **Base URL locale:** `http://127.0.0.1:8000`
-**Base URL di produzione:** `https://[INSERISCI-TUO-USERNAME].pythonanywhere.com`
+**Base URL di produzione:** `https://scarpinomirko.pythonanywhere.com`
 
 *(Nei seguenti comandi viene utilizzato l'indirizzo locale. Per testare in produzione, sostituire l'URL di base).*
 
